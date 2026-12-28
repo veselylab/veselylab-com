@@ -357,3 +357,20 @@
       .usecases-grid { grid-template-columns: 1fr; }
       .fd-node { min-width: 80px; padding: 12px 10px; }
     }
+
+    /* Contact form */
+    #jaybird { display: grid; gap: 16px; max-width: 520px; margin: 32px auto 0; text-align: left; position: relative; }
+    #jaybird label { display: grid; gap: 6px; color: var(--text); font-size: .9rem; }
+    #jaybird input, #jaybird textarea {
+      width: 100%; padding: 12px 14px; font: inherit; font-size: 1rem; color: var(--text);
+      background: var(--card); border: 1px solid var(--muted); border-radius: var(--r);
+    }
+    #jaybird textarea { resize: vertical; }
+    #jaybird input:focus, #jaybird textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    #jaybird .btn-primary { justify-content: center; border: 0; cursor: pointer; font-family: inherit; }
+    #jaybird .btn-primary:disabled { opacity: .5; cursor: wait; }
+    #jaybird .jb-hp { position: absolute; left: -9999px; }
+    #jaybird p { margin: 0; max-width: none; }
+    #jaybird .jb-status { color: var(--text); }
+    #jaybird .jb-status:empty { display: none; }
+    #jaybird .jb-note { font-size: .85rem; }
