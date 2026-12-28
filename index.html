@@ -596,10 +596,17 @@
     <span class="eyebrow">Start Building</span>
     <h2>Bring Intelligence<br>Into the Physical World</h2>
     <p>From NFC-enabled objects to AI-linked devices and programmable ownership systems, VeselyLAB helps turn physical products into intelligent interfaces.</p>
-    <div class="cta-btns">
-      <a href="mailto:hello@veselylab.com" class="btn-primary">Start a Project →</a>
-      <a href="mailto:hello@veselylab.com" class="btn-ghost">Talk to Us</a>
-    </div>
+    <form id="jaybird" data-site="veselylab-com" data-api="https://forms.veselylab.com/api/submit" novalidate>
+      <label>Name <input name="full_name" autocomplete="name" maxlength="120" required></label>
+      <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>Phone (optional) <input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <label>What do you want to build? <textarea name="message" rows="5" maxlength="5000" required></textarea></label>
+      <div class="jb-hp" aria-hidden="true"><label>Leave empty <input name="website_hp" tabindex="-1" autocomplete="off"></label></div>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAHF2xpO37lA7CBhG" data-theme="dark" data-language="en"></div>
+      <button type="submit" class="btn-primary">Start a Project →</button>
+      <p class="jb-status" role="status" aria-live="polite"></p>
+      <p class="jb-note">We use your details only to reply to your enquiry and delete them from the form system after 90 days.</p>
+    </form>
   </div>
 </section>
 
@@ -609,7 +616,7 @@
     <div class="footer-links">
       <a href="#">Privacy Policy</a>
       <a href="#">Terms</a>
-      <a href="mailto:hello@veselylab.com">Contact</a>
+      <a href="#cta">Contact</a>
       <a href="https://github.com/veselylab" target="_blank" rel="noopener">GitHub</a>
       <a href="https://vesely.ai" target="_blank" rel="noopener">vesely.ai →</a>
     </div>
@@ -619,5 +626,7 @@
 
 
   <script src="script.js"></script>
+  <script src="contact-form.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>
