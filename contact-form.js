@@ -33,4 +33,7 @@
     window.turnstile?.reset(form.querySelector(".cf-turnstile"));
     button.disabled = false;
   });
+  // Only the ready script enables the button. Without it the browser would submit the form on its own.
+  status.textContent = "";
+  button.disabled = false;
 })();
